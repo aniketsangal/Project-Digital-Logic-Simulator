@@ -1,0 +1,118 @@
+{
+  "app": "LogicLab",
+  "version": 1,
+  "name": "Half-Adder",
+  "meta": {
+    "description": "Adds two 1-bit binary numbers A and B. Sum = A ⊕ B, Carry = A · B.",
+    "exportedAt": "2026-12-29T15:43:55.825Z"
+  },
+  "nodes": [
+    {
+      "id": "note_my8vm1ta_1_hr7g",
+      "type": "NOTE",
+      "x": 80,
+      "y": 40,
+      "label": "Half-Adder:  S = A ⊕ B   |   C = A · B",
+      "value": 0,
+      "inputCount": 0
+    },
+    {
+      "id": "input_my8vm1tb_2_vxe9",
+      "type": "INPUT",
+      "x": 80,
+      "y": 140,
+      "label": "A",
+      "value": 1,
+      "inputCount": 0
+    },
+    {
+      "id": "input_my8vm1tb_3_88do",
+      "type": "INPUT",
+      "x": 80,
+      "y": 260,
+      "label": "B",
+      "value": 1,
+      "inputCount": 0
+    },
+    {
+      "id": "xor_my8vm1tb_4_sk60",
+      "type": "XOR",
+      "x": 300,
+      "y": 130,
+      "label": "XOR",
+      "value": 0,
+      "inputCount": 2
+    },
+    {
+      "id": "and_my8vm1tb_5_6x8g",
+      "type": "AND",
+      "x": 300,
+      "y": 250,
+      "label": "AND",
+      "value": 0,
+      "inputCount": 2
+    },
+    {
+      "id": "output_my8vm1tb_6_lngq",
+      "type": "OUTPUT",
+      "x": 520,
+      "y": 136,
+      "label": "S",
+      "value": 0,
+      "inputCount": 1
+    },
+    {
+      "id": "output_my8vm1tb_7_ooed",
+      "type": "OUTPUT",
+      "x": 520,
+      "y": 256,
+      "label": "C",
+      "value": 0,
+      "inputCount": 1
+    }
+  ],
+  "wires": [
+    {
+      "id": "wire_my8vm1tb_8_540u",
+      "from": "input_my8vm1tb_2_vxe9",
+      "fromPin": 0,
+      "to": "xor_my8vm1tb_4_sk60",
+      "toPin": 0
+    },
+    {
+      "id": "wire_my8vm1tc_9_7lwo",
+      "from": "input_my8vm1tb_3_88do",
+      "fromPin": 0,
+      "to": "xor_my8vm1tb_4_sk60",
+      "toPin": 1
+    },
+    {
+      "id": "wire_my8vm1tc_10_0z9v",
+      "from": "input_my8vm1tb_2_vxe9",
+      "fromPin": 0,
+      "to": "and_my8vm1tb_5_6x8g",
+      "toPin": 0
+    },
+    {
+      "id": "wire_my8vm1tc_11_fk7l",
+      "from": "input_my8vm1tb_3_88do",
+      "fromPin": 0,
+      "to": "and_my8vm1tb_5_6x8g",
+      "toPin": 1
+    },
+    {
+      "id": "wire_my8vm1tc_12_xn41",
+      "from": "xor_my8vm1tb_4_sk60",
+      "fromPin": 0,
+      "to": "output_my8vm1tb_6_lngq",
+      "toPin": 0
+    },
+    {
+      "id": "wire_my8vm1tc_13_id3b",
+      "from": "and_my8vm1tb_5_6x8g",
+      "fromPin": 0,
+      "to": "output_my8vm1tb_7_ooed",
+      "toPin": 0
+    }
+  ]
+}
