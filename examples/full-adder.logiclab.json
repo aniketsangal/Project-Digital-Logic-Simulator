@@ -1,0 +1,196 @@
+{
+  "app": "LogicLab",
+  "version": 1,
+  "name": "Full-Adder",
+  "meta": {
+    "description": "Adds A, B, and Carry-In (Cin). S = A ⊕ B ⊕ Cin, Cout = AB + Cin(A ⊕ B).",
+    "exportedAt": "2026-12-29T15:43:55.841Z"
+  },
+  "nodes": [
+    {
+      "id": "note_my8vm1ts_14_vhzv",
+      "type": "NOTE",
+      "x": 60,
+      "y": 30,
+      "label": "Full-Adder:  S = A ⊕ B ⊕ Cin   |   Cout = AB + Cin(A ⊕ B)",
+      "value": 0,
+      "inputCount": 0
+    },
+    {
+      "id": "input_my8vm1ts_15_037y",
+      "type": "INPUT",
+      "x": 60,
+      "y": 100,
+      "label": "A",
+      "value": 1,
+      "inputCount": 0
+    },
+    {
+      "id": "input_my8vm1tt_16_h8sf",
+      "type": "INPUT",
+      "x": 60,
+      "y": 200,
+      "label": "B",
+      "value": 1,
+      "inputCount": 0
+    },
+    {
+      "id": "input_my8vm1tt_17_hkg7",
+      "type": "INPUT",
+      "x": 60,
+      "y": 320,
+      "label": "Cin",
+      "value": 0,
+      "inputCount": 0
+    },
+    {
+      "id": "xor_my8vm1tt_18_xaph",
+      "type": "XOR",
+      "x": 240,
+      "y": 120,
+      "label": "XOR1",
+      "value": 0,
+      "inputCount": 2
+    },
+    {
+      "id": "and_my8vm1tt_19_kg87",
+      "type": "AND",
+      "x": 240,
+      "y": 240,
+      "label": "AND1",
+      "value": 0,
+      "inputCount": 2
+    },
+    {
+      "id": "xor_my8vm1tt_20_i1iq",
+      "type": "XOR",
+      "x": 440,
+      "y": 130,
+      "label": "XOR2",
+      "value": 0,
+      "inputCount": 2
+    },
+    {
+      "id": "and_my8vm1tt_21_0alh",
+      "type": "AND",
+      "x": 440,
+      "y": 240,
+      "label": "AND2",
+      "value": 0,
+      "inputCount": 2
+    },
+    {
+      "id": "or_my8vm1tt_22_kk73",
+      "type": "OR",
+      "x": 620,
+      "y": 260,
+      "label": "OR",
+      "value": 0,
+      "inputCount": 2
+    },
+    {
+      "id": "output_my8vm1tt_23_evct",
+      "type": "OUTPUT",
+      "x": 780,
+      "y": 136,
+      "label": "S",
+      "value": 0,
+      "inputCount": 1
+    },
+    {
+      "id": "output_my8vm1tt_24_mt09",
+      "type": "OUTPUT",
+      "x": 780,
+      "y": 266,
+      "label": "Cout",
+      "value": 0,
+      "inputCount": 1
+    }
+  ],
+  "wires": [
+    {
+      "id": "wire_my8vm1tt_25_mw60",
+      "from": "input_my8vm1ts_15_037y",
+      "fromPin": 0,
+      "to": "xor_my8vm1tt_18_xaph",
+      "toPin": 0
+    },
+    {
+      "id": "wire_my8vm1tt_26_6toy",
+      "from": "input_my8vm1tt_16_h8sf",
+      "fromPin": 0,
+      "to": "xor_my8vm1tt_18_xaph",
+      "toPin": 1
+    },
+    {
+      "id": "wire_my8vm1tt_27_nj05",
+      "from": "input_my8vm1ts_15_037y",
+      "fromPin": 0,
+      "to": "and_my8vm1tt_19_kg87",
+      "toPin": 0
+    },
+    {
+      "id": "wire_my8vm1tt_28_fthi",
+      "from": "input_my8vm1tt_16_h8sf",
+      "fromPin": 0,
+      "to": "and_my8vm1tt_19_kg87",
+      "toPin": 1
+    },
+    {
+      "id": "wire_my8vm1tt_29_nenr",
+      "from": "xor_my8vm1tt_18_xaph",
+      "fromPin": 0,
+      "to": "xor_my8vm1tt_20_i1iq",
+      "toPin": 0
+    },
+    {
+      "id": "wire_my8vm1tt_30_3c4u",
+      "from": "input_my8vm1tt_17_hkg7",
+      "fromPin": 0,
+      "to": "xor_my8vm1tt_20_i1iq",
+      "toPin": 1
+    },
+    {
+      "id": "wire_my8vm1tt_31_lpf6",
+      "from": "xor_my8vm1tt_18_xaph",
+      "fromPin": 0,
+      "to": "and_my8vm1tt_21_0alh",
+      "toPin": 0
+    },
+    {
+      "id": "wire_my8vm1tt_32_4fbz",
+      "from": "input_my8vm1tt_17_hkg7",
+      "fromPin": 0,
+      "to": "and_my8vm1tt_21_0alh",
+      "toPin": 1
+    },
+    {
+      "id": "wire_my8vm1tt_33_8wnl",
+      "from": "and_my8vm1tt_21_0alh",
+      "fromPin": 0,
+      "to": "or_my8vm1tt_22_kk73",
+      "toPin": 0
+    },
+    {
+      "id": "wire_my8vm1tt_34_u9gz",
+      "from": "and_my8vm1tt_19_kg87",
+      "fromPin": 0,
+      "to": "or_my8vm1tt_22_kk73",
+      "toPin": 1
+    },
+    {
+      "id": "wire_my8vm1tt_35_b157",
+      "from": "xor_my8vm1tt_20_i1iq",
+      "fromPin": 0,
+      "to": "output_my8vm1tt_23_evct",
+      "toPin": 0
+    },
+    {
+      "id": "wire_my8vm1tt_36_mz36",
+      "from": "or_my8vm1tt_22_kk73",
+      "fromPin": 0,
+      "to": "output_my8vm1tt_24_mt09",
+      "toPin": 0
+    }
+  ]
+}
