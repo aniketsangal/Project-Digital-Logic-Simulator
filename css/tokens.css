@@ -1,0 +1,87 @@
+:root {
+  /* Fonts */
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', ui-monospace, monospace;
+
+  /* Spacing & Radii */
+  --header-height: 54px;
+  --palette-width: 214px;
+  --drawer-width: 348px;
+  --statusbar-height: 30px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  /* Dark Lab Theme (default) */
+  --bg-app: #090e1a;
+  --bg-surface: #0f172a;
+  --bg-elevated: #162033;
+  --bg-hover: #1e2c45;
+  --bg-canvas: #0b1120;
+
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.28);
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  --accent: #38bdf8;
+  --accent-strong: #0ea5e9;
+  --accent-soft: rgba(56, 189, 248, 0.14);
+
+  --sig-high: #10b981;
+  --sig-high-bright: #34d399;
+  --sig-high-soft: rgba(16, 185, 129, 0.16);
+  --sig-low: #475569;
+  --sig-unknown: #f59e0b;
+  --danger: #f43f5e;
+  --danger-soft: rgba(244, 63, 94, 0.15);
+
+  --gate-fill: #151f33;
+  --gate-stroke: #64748b;
+  --gate-label: #e2e8f0;
+  --grid-dot: rgba(148, 163, 184, 0.22);
+  --grid-line-minor: rgba(148, 163, 184, 0.06);
+  --grid-line-major: rgba(148, 163, 184, 0.14);
+
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 18px 48px rgba(0, 0, 0, 0.55);
+}
+
+[data-theme='light'] {
+  --bg-app: #edf2f7;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f8fafc;
+  --bg-hover: #e2e8f0;
+  --bg-canvas: #f4f7fb;
+
+  --border-subtle: rgba(15, 23, 42, 0.1);
+  --border-strong: rgba(15, 23, 42, 0.22);
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  --accent: #0284c7;
+  --accent-strong: #0369a1;
+  --accent-soft: rgba(2, 132, 199, 0.12);
+
+  --sig-high: #059669;
+  --sig-high-bright: #10b981;
+  --sig-high-soft: rgba(5, 150, 105, 0.14);
+  --sig-low: #64748b;
+  --sig-unknown: #d97706;
+  --danger: #e11d48;
+  --danger-soft: rgba(225, 29, 72, 0.1);
+
+  --gate-fill: #ffffff;
+  --gate-stroke: #334155;
+  --gate-label: #0f172a;
+  --grid-dot: rgba(15, 23, 42, 0.16);
+  --grid-line-minor: rgba(2, 132, 199, 0.08);
+  --grid-line-major: rgba(2, 132, 199, 0.16);
+
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.1);
+  --shadow-lg: 0 18px 48px rgba(15, 23, 42, 0.18);
+}
