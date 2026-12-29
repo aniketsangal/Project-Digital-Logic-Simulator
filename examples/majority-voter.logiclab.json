@@ -1,0 +1,164 @@
+{
+  "app": "LogicLab",
+  "version": 1,
+  "name": "3-Input Majority Voter",
+  "meta": {
+    "description": "Outputs 1 when two or more inputs are 1: Y = AB + BC + AC.",
+    "exportedAt": "2026-12-29T15:43:55.844Z"
+  },
+  "nodes": [
+    {
+      "id": "note_my8vm1tv_37_02ws",
+      "type": "NOTE",
+      "x": 60,
+      "y": 30,
+      "label": "Majority Voter:  Y = AB + BC + AC",
+      "value": 0,
+      "inputCount": 0
+    },
+    {
+      "id": "input_my8vm1tv_38_46ql",
+      "type": "INPUT",
+      "x": 60,
+      "y": 100,
+      "label": "A",
+      "value": 1,
+      "inputCount": 0
+    },
+    {
+      "id": "input_my8vm1tv_39_0iqe",
+      "type": "INPUT",
+      "x": 60,
+      "y": 200,
+      "label": "B",
+      "value": 1,
+      "inputCount": 0
+    },
+    {
+      "id": "input_my8vm1tv_40_hcg2",
+      "type": "INPUT",
+      "x": 60,
+      "y": 300,
+      "label": "C",
+      "value": 0,
+      "inputCount": 0
+    },
+    {
+      "id": "and_my8vm1tv_41_ntqd",
+      "type": "AND",
+      "x": 280,
+      "y": 90,
+      "label": "AB",
+      "value": 0,
+      "inputCount": 2
+    },
+    {
+      "id": "and_my8vm1tv_42_os9d",
+      "type": "AND",
+      "x": 280,
+      "y": 200,
+      "label": "BC",
+      "value": 0,
+      "inputCount": 2
+    },
+    {
+      "id": "and_my8vm1tv_43_fuih",
+      "type": "AND",
+      "x": 280,
+      "y": 310,
+      "label": "AC",
+      "value": 0,
+      "inputCount": 2
+    },
+    {
+      "id": "or_my8vm1tv_44_4vrq",
+      "type": "OR",
+      "x": 500,
+      "y": 190,
+      "label": "OR",
+      "value": 0,
+      "inputCount": 3
+    },
+    {
+      "id": "output_my8vm1tv_45_0e0z",
+      "type": "OUTPUT",
+      "x": 680,
+      "y": 202,
+      "label": "Y",
+      "value": 0,
+      "inputCount": 1
+    }
+  ],
+  "wires": [
+    {
+      "id": "wire_my8vm1tv_46_s34u",
+      "from": "input_my8vm1tv_38_46ql",
+      "fromPin": 0,
+      "to": "and_my8vm1tv_41_ntqd",
+      "toPin": 0
+    },
+    {
+      "id": "wire_my8vm1tw_47_43h5",
+      "from": "input_my8vm1tv_39_0iqe",
+      "fromPin": 0,
+      "to": "and_my8vm1tv_41_ntqd",
+      "toPin": 1
+    },
+    {
+      "id": "wire_my8vm1tw_48_ejmm",
+      "from": "input_my8vm1tv_39_0iqe",
+      "fromPin": 0,
+      "to": "and_my8vm1tv_42_os9d",
+      "toPin": 0
+    },
+    {
+      "id": "wire_my8vm1tw_49_dcuj",
+      "from": "input_my8vm1tv_40_hcg2",
+      "fromPin": 0,
+      "to": "and_my8vm1tv_42_os9d",
+      "toPin": 1
+    },
+    {
+      "id": "wire_my8vm1tw_50_vrjn",
+      "from": "input_my8vm1tv_38_46ql",
+      "fromPin": 0,
+      "to": "and_my8vm1tv_43_fuih",
+      "toPin": 0
+    },
+    {
+      "id": "wire_my8vm1tw_51_z61s",
+      "from": "input_my8vm1tv_40_hcg2",
+      "fromPin": 0,
+      "to": "and_my8vm1tv_43_fuih",
+      "toPin": 1
+    },
+    {
+      "id": "wire_my8vm1tw_52_p2rj",
+      "from": "and_my8vm1tv_41_ntqd",
+      "fromPin": 0,
+      "to": "or_my8vm1tv_44_4vrq",
+      "toPin": 0
+    },
+    {
+      "id": "wire_my8vm1tw_53_dmzp",
+      "from": "and_my8vm1tv_42_os9d",
+      "fromPin": 0,
+      "to": "or_my8vm1tv_44_4vrq",
+      "toPin": 1
+    },
+    {
+      "id": "wire_my8vm1tw_54_wwnr",
+      "from": "and_my8vm1tv_43_fuih",
+      "fromPin": 0,
+      "to": "or_my8vm1tv_44_4vrq",
+      "toPin": 2
+    },
+    {
+      "id": "wire_my8vm1tw_55_1df7",
+      "from": "or_my8vm1tv_44_4vrq",
+      "fromPin": 0,
+      "to": "output_my8vm1tv_45_0e0z",
+      "toPin": 0
+    }
+  ]
+}
