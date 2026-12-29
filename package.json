@@ -1,0 +1,25 @@
+{
+  "name": "logiclab-digital-logic-simulator",
+  "version": "1.0.0",
+  "description": "Interactive digital electronics laboratory built with pure HTML, CSS, JavaScript, and SVG.",
+  "private": true,
+  "scripts": {
+    "test": "node tests/test-runner.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aniketsangal/Project-Digital-Logic-Simulator.git"
+  },
+  "keywords": [
+    "digital-logic",
+    "logic-gates",
+    "simulator",
+    "svg",
+    "truth-table",
+    "quine-mccluskey",
+    "karnaugh-map",
+    "adder"
+  ],
+  "author": "Aniket Sangal <aniket11807@gmail.com>",
+  "license": "MIT"
+}
